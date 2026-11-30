@@ -2,7 +2,7 @@
 
 # Anisotropic Stochasticity for Inference-Time Scaling of Flow Models
 
-**Yeonwoo Cha · Yunseo Park · Seunghoon Hong**
+**[Yeonwoo Cha](https://yeonwoo378.github.io/) · [Yunseo Park](https://pys0622.github.io/) · [Seunghoon Hong](https://maga33.github.io/)**
 
 KAIST
 
